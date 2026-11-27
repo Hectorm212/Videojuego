@@ -105,7 +105,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 80
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -172,10 +172,10 @@ TextureImporter:
       name: Victor_0
       rect:
         serializedVersion: 2
-        x: 21
-        y: 720
-        width: 218
-        height: 244
+        x: 10
+        y: 253
+        width: 69
+        height: 94
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -194,10 +194,10 @@ TextureImporter:
       name: Victor_1
       rect:
         serializedVersion: 2
-        x: 235
-        y: 726
-        width: 199
-        height: 240
+        x: 95
+        y: 253
+        width: 79
+        height: 94
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -216,10 +216,10 @@ TextureImporter:
       name: Victor_2
       rect:
         serializedVersion: 2
-        x: 448
-        y: 726
-        width: 172
-        height: 240
+        x: 191
+        y: 254
+        width: 68
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -238,10 +238,10 @@ TextureImporter:
       name: Victor_3
       rect:
         serializedVersion: 2
-        x: 604
-        y: 722
-        width: 190
-        height: 240
+        x: 278
+        y: 254
+        width: 74
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -260,10 +260,10 @@ TextureImporter:
       name: Victor_4
       rect:
         serializedVersion: 2
-        x: 787
-        y: 730
-        width: 196
-        height: 232
+        x: 366
+        y: 255
+        width: 77
+        height: 90
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -282,10 +282,10 @@ TextureImporter:
       name: Victor_5
       rect:
         serializedVersion: 2
-        x: 985
-        y: 720
-        width: 184
-        height: 244
+        x: 458
+        y: 253
+        width: 74
+        height: 95
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -304,10 +304,10 @@ TextureImporter:
       name: Victor_6
       rect:
         serializedVersion: 2
-        x: 1180
-        y: 722
-        width: 166
-        height: 242
+        x: 553
+        y: 254
+        width: 64
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -326,10 +326,10 @@ TextureImporter:
       name: Victor_7
       rect:
         serializedVersion: 2
-        x: 1336
-        y: 724
-        width: 200
-        height: 238
+        x: 636
+        y: 254
+        width: 77
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -348,10 +348,10 @@ TextureImporter:
       name: Victor_8
       rect:
         serializedVersion: 2
-        x: 181
-        y: 388
-        width: 241
-        height: 250
+        x: 2
+        y: 131
+        width: 86
+        height: 98
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -370,10 +370,10 @@ TextureImporter:
       name: Victor_9
       rect:
         serializedVersion: 2
-        x: 493
-        y: 386
-        width: 196
-        height: 246
+        x: 99
+        y: 132
+        width: 71
+        height: 96
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -392,10 +392,10 @@ TextureImporter:
       name: Victor_10
       rect:
         serializedVersion: 2
-        x: 706
-        y: 386
-        width: 187
-        height: 250
+        x: 182
+        y: 132
+        width: 85
+        height: 97
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -414,10 +414,10 @@ TextureImporter:
       name: Victor_11
       rect:
         serializedVersion: 2
-        x: 913
-        y: 384
-        width: 193
-        height: 252
+        x: 277
+        y: 131
+        width: 75
+        height: 98
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -436,10 +436,10 @@ TextureImporter:
       name: Victor_12
       rect:
         serializedVersion: 2
-        x: 1132
-        y: 384
-        width: 184
-        height: 248
+        x: 362
+        y: 133
+        width: 86
+        height: 95
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -458,10 +458,10 @@ TextureImporter:
       name: Victor_13
       rect:
         serializedVersion: 2
-        x: 19
-        y: 56
-        width: 208
-        height: 220
+        x: 7
+        y: 17
+        width: 75
+        height: 87
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -480,10 +480,10 @@ TextureImporter:
       name: Victor_14
       rect:
         serializedVersion: 2
-        x: 289
-        y: 56
-        width: 196
-        height: 252
+        x: 97
+        y: 10
+        width: 75
+        height: 100
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -502,10 +502,10 @@ TextureImporter:
       name: Victor_15
       rect:
         serializedVersion: 2
-        x: 544
-        y: 106
-        width: 199
-        height: 234
+        x: 188
+        y: 14
+        width: 73
+        height: 93
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -524,10 +524,10 @@ TextureImporter:
       name: Victor_16
       rect:
         serializedVersion: 2
-        x: 778
-        y: 82
-        width: 187
-        height: 258
+        x: 280
+        y: 10
+        width: 69
+        height: 101
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -546,10 +546,10 @@ TextureImporter:
       name: Victor_17
       rect:
         serializedVersion: 2
-        x: 1033
-        y: 48
-        width: 178
-        height: 266
+        x: 367
+        y: 9
+        width: 76
+        height: 103
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -568,10 +568,10 @@ TextureImporter:
       name: Victor_18
       rect:
         serializedVersion: 2
-        x: 1297
-        y: 52
-        width: 163
-        height: 230
+        x: 457
+        y: 15
+        width: 76
+        height: 90
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

@@ -1,158 +1,245 @@
+
 using UnityEngine;
 
+[RequireComponent(typeof(Rigidbody2D), typeof(Collider2D))]
 public class EnemyScript : MonoBehaviour
 {
-    [Header("Detección del Jugador")]
-    public Transform player;
-    public float detectionRadius = 5f;
+    private Rigidbody2D rb;
+    private int direction = 1;
+    private bool isDead = false;
+
+    // =====================================
+    // MOVIMIENTO
+    // =====================================
 
     [Header("Movimiento")]
     public float speed = 2f;
 
-    [Header("Detección de Suelo / Borde")]
-    public Transform edgeCheck;                                  // Punto delantero para detectar borde
-    public Vector2 edgeCheckSize = new Vector2(0.2f, 0.2f);      // Tamaño del área de detección
-    public LayerMask Ground;                                // Capa del suelo
+    // =====================================
+    // DETECCIÓN DEL SUELO Y PAREDES
+    // =====================================
 
-    [Header("Daño al Jugador")]
-    public int damageAmount = 1;
+    [Header("Detección de suelo")]
+    public Transform groundCheck;
+    public float groundDistance = 0.5f;
+    public LayerMask groundLayer;
 
-    private Rigidbody2D rb2D;
-    private Vector2 movement;
-    private bool facingRight = true;        // Para saber hacia dónde mira
-    private bool hasGroundAhead = true;     // ¿Hay suelo delante?
+    [Header("Detección de paredes")]
+    public Transform wallCheck;
+    public float wallDistance = 0.3f;
 
-    void Start()
+    // =====================================
+    // DETECCIÓN PARA APLASTAR ENEMIGO
+    // =====================================
+
+    [Header("Detección de aplastamiento")]
+    public Transform stompCheck;
+    public float stompDistance = 0.7f;
+    public LayerMask playerLayer;
+
+    [Header("Rebote del jugador")]
+    public float stompForce = 7f;
+
+    // =====================================
+    // INICIALIZACIÓN
+    // =====================================
+
+    void Awake()
     {
-        rb2D = GetComponent<Rigidbody2D>();
-
-        if (player == null)
-        {
-            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
-            if (playerObj != null)
-                player = playerObj.transform;
-        }
+        rb = GetComponent<Rigidbody2D>();
     }
 
-    void Update()
-    {
-        if (player == null || !player.gameObject.activeInHierarchy)
-        {
-            movement = Vector2.zero;
-            return;
-        }
-
-        // 1) Comprobamos si hay suelo delante
-        UpdateGroundAhead();
-
-        // 2) Calculamos distancia al jugador
-        float distanceToPlayer = Vector2.Distance(transform.position, player.position);
-
-        if (distanceToPlayer <= detectionRadius)
-        {
-            Vector2 direction = (player.position - transform.position).normalized;
-            float desiredDir = Mathf.Sign(direction.x); // -1 = izquierda, 1 = derecha
-
-            // 3) Si el jugador está en la dirección en la que NO hay suelo → no avanzamos
-            bool playerAhead = (desiredDir > 0 && facingRight) || (desiredDir < 0 && !facingRight);
-
-            if (!hasGroundAhead && playerAhead)
-            {
-                // Borde delante → se detiene (no se cae)
-                movement = Vector2.zero;
-            }
-            else
-            {
-                movement = new Vector2(desiredDir, 0);
-            }
-        }
-        else
-        {
-            movement = Vector2.zero;
-        }
-
-        CheckFlip();
-    }
+    // =====================================
+    // MOVIMIENTO
+    // =====================================
 
     void FixedUpdate()
     {
-        rb2D.MovePosition(rb2D.position + movement * speed * Time.fixedDeltaTime);
-    }
+        if (isDead || rb == null) return;
 
-    void CheckFlip()
-    {
-        if (movement.x > 0)
-        {
-            facingRight = true;
-            transform.localScale = new Vector3(-1, 1, 1); // Ajusta el signo según tu sprite
-        }
-        else if (movement.x < 0)
-        {
-            facingRight = false;
-            transform.localScale = new Vector3(1, 1, 1);
-        }
-    }
-
-    // ============================================
-    //   DETECCIÓN DE BORDE (igual estilo que PlayerScript)
-    // ============================================
-
-    /// <summary>
-    /// Verifica si hay suelo justo delante del enemigo.
-    /// </summary>
-    void UpdateGroundAhead()
-    {
-        if (edgeCheck == null) return;
-
-        hasGroundAhead = Physics2D.OverlapBox(
-            edgeCheck.position,
-            edgeCheckSize,
-            0f,
-            Ground
+        rb.linearVelocity = new Vector2(
+            direction * speed,
+            rb.linearVelocity.y
         );
+
+        CheckGround();
+        CheckWall();
     }
 
-    private void OnDrawGizmosSelected()
-    {
-        // Área de detección del jugador (radio)
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, detectionRadius);
+    // =====================================
+    // DETECTAR SUELO
+    // =====================================
 
-        // Área de detección de borde
-        if (edgeCheck != null)
+    void CheckGround()
+    {
+        if (groundCheck == null) return;
+
+        RaycastHit2D hit = Physics2D.Raycast(
+            groundCheck.position,
+            Vector2.down,
+            groundDistance,
+            groundLayer
+        );
+
+        Debug.DrawRay(
+            groundCheck.position,
+            Vector2.down * groundDistance,
+            Color.green
+        );
+
+        if (!hit)
         {
-            Gizmos.color = Color.cyan;
-            Gizmos.DrawWireCube(edgeCheck.position, edgeCheckSize);
+            ChangeDirection();
         }
     }
 
-    // ============================================
-    //   CONTACTO CON EL JUGADOR
-    // ============================================
+    // =====================================
+    // DETECTAR PAREDES
+    // =====================================
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    void CheckWall()
     {
-        if (collision.gameObject.CompareTag("Player"))
+        if (wallCheck == null) return;
+
+        RaycastHit2D hit = Physics2D.Raycast(
+            wallCheck.position,
+            Vector2.right * direction,
+            wallDistance,
+            groundLayer
+        );
+
+        Debug.DrawRay(
+            wallCheck.position,
+            Vector2.right * direction * wallDistance,
+            Color.red
+        );
+
+        if (hit)
         {
-            DamagePlayer(collision.gameObject);
+            ChangeDirection();
         }
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    // =====================================
+    // CAMBIAR DIRECCIÓN
+    // =====================================
+
+    void ChangeDirection()
     {
-        if (other.CompareTag("Player"))
+        direction *= -1;
+
+        Vector3 scale = transform.localScale;
+        scale.x *= -1;
+        transform.localScale = scale;
+    }
+
+    // =====================================
+    // DETECTAR SI EL JUGADOR HA PISADO AL ENEMIGO
+    // =====================================
+
+    bool IsPlayerStomping(Collision2D collision)
+    {
+        Collider2D enemyCollider = GetComponent<Collider2D>();
+        Collider2D playerCollider = collision.collider;
+
+        if (enemyCollider == null || playerCollider == null)
+            return false;
+
+        // El jugador debe estar sobre la parte superior del enemigo. Se usa la
+        // geometría de los colliders en vez de un raycast dependiente del Inspector.
+        float playerBottom = playerCollider.bounds.min.y;
+        float enemyTop = enemyCollider.bounds.max.y;
+
+        return playerBottom >= enemyTop - 0.2f;
+    }
+
+    // =====================================
+    // COLISIONES
+    // =====================================
+
+    void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (isDead) return;
+
+        if (!collision.gameObject.CompareTag("Player") &&
+            !collision.collider.CompareTag("Player"))
+            return;
+
+        PlayerScript player = collision.gameObject.GetComponentInParent<PlayerScript>();
+
+        Rigidbody2D playerRb =
+            collision.rigidbody;
+
+        if (player == null || playerRb == null)
+            return;
+
+        // Al entrar en contacto, el solver puede haber reducido la velocidad a
+        // cero. La posición relativa de los colliders es la comprobación fiable.
+        if (playerRb.linearVelocity.y <= 0.5f &&
+            IsPlayerStomping(collision))
         {
-            DamagePlayer(other.gameObject);
+            StompEnemy(playerRb);
+        }
+        else
+        {
+            // Contacto lateral
+            player.GetDamage(1);
         }
     }
 
-    private void DamagePlayer(GameObject playerObj)
+    // =====================================
+    // ELIMINAR ENEMIGO
+    // =====================================
+
+    void StompEnemy(Rigidbody2D playerRb)
     {
-        PlayerScript playerScript = playerObj.GetComponent<PlayerScript>();
-        if (playerScript != null)
+        if (isDead) return;
+
+        isDead = true;
+
+        if (rb != null)
+            rb.linearVelocity = Vector2.zero;
+
+        playerRb.linearVelocity = new Vector2(
+            playerRb.linearVelocity.x,
+            stompForce
+        );
+
+        Destroy(gameObject);
+    }
+
+    // =====================================
+    // DIBUJAR RAYOS EN EL EDITOR
+    // =====================================
+
+    void OnDrawGizmos()
+    {
+        if (groundCheck != null)
         {
-            playerScript.GetDamage(damageAmount);
-            Debug.Log($"Enemigo tocó al jugador. Vidas restantes: {playerScript.Lives}");
+            Gizmos.color = Color.green;
+            Gizmos.DrawLine(
+                groundCheck.position,
+                groundCheck.position + Vector3.down * groundDistance
+            );
+        }
+
+        if (wallCheck != null)
+        {
+            Gizmos.color = Color.red;
+            Gizmos.DrawLine(
+                wallCheck.position,
+                wallCheck.position +
+                Vector3.right * direction * wallDistance
+            );
+        }
+
+        if (stompCheck != null)
+        {
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawLine(
+                stompCheck.position,
+                stompCheck.position + Vector3.up * stompDistance
+            );
         }
     }
 }
