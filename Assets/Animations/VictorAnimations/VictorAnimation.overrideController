@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: VictorAnimation
+  m_Controller: {fileID: 9100000, guid: 985bb43abb32b7c4c82da316c9da1e0a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 706bbb9ae8e745a408e41b9c2f25109c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: dff7cefe15e37654e82a9d659d23b36d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cba4e8e9c7525f848a71d303fe630926, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 64265c28ea7fc054fb9ed39b9c5232ff, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d696b617580138042b269c3cb36c5f7e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ae142472cd9109e42ad4ad7c76b50f89, type: 2}

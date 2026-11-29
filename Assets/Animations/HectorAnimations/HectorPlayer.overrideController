@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: HectorPlayer
+  m_Controller: {fileID: 9100000, guid: 985bb43abb32b7c4c82da316c9da1e0a, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: d696b617580138042b269c3cb36c5f7e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f5c37258e62f6bd48aa1fe06b4b6a693, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cba4e8e9c7525f848a71d303fe630926, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 020ecf4fac1f7fb48ba7bba8b97c3add, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 706bbb9ae8e745a408e41b9c2f25109c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: cb8be5c26d9fd0243afb7e6824f658d2, type: 2}

@@ -21,7 +21,7 @@ public class MainMenuScript : MonoBehaviour
         PlayerPrefs.SetInt("PersonajeElegido", personajeSeleccionado);
         PlayerPrefs.Save();
 
-        SceneManager.LoadScene("GameScene");
+        SceneManager.LoadScene("Nivel1");
     }
 
     public void ExitGame()
