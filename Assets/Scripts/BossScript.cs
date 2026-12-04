@@ -24,7 +24,12 @@ public class BossScript : MonoBehaviour
     [SerializeField] private float blinkDuration = 0.6f;
     [SerializeField] private float blinkInterval = 0.1f;
 
+    [Header("Recompensa al morir")]
+    [SerializeField] private GameObject paperPrefab;
+    [SerializeField] private Transform paperSpawnPoint; // Opcional: si queda vacío, aparece donde murió el jefe
+
     private Rigidbody2D rb;
+    private Collider2D bossCollider;
     private Vector2 movement;
     private bool isDead;
     private SpriteRenderer[] spriteRenderers;
@@ -32,6 +37,7 @@ public class BossScript : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        bossCollider = GetComponent<Collider2D>();
         lives = maxLives;
         spriteRenderers = GetComponentsInChildren<SpriteRenderer>();
 
@@ -105,8 +111,6 @@ public class BossScript : MonoBehaviour
 
     private bool IsPlayerStomping(Collider2D playerCollider)
     {
-        Collider2D bossCollider = GetComponent<Collider2D>();
-
         if (playerCollider == null || bossCollider == null) return false;
 
         return playerCollider.bounds.min.y >= bossCollider.bounds.max.y - 0.2f;
@@ -121,13 +125,33 @@ public class BossScript : MonoBehaviour
 
         if (lives <= 0)
         {
-            isDead = true;
-            rb.linearVelocity = Vector2.zero;
-            Destroy(gameObject);
+            StartCoroutine(DeathRoutine());
             return;
         }
 
         StartCoroutine(BlinkEffect());
+    }
+
+    private IEnumerator DeathRoutine()
+    {
+        isDead = true;
+        movement = Vector2.zero;
+        rb.linearVelocity = Vector2.zero;
+
+        if (bossCollider != null)
+            bossCollider.enabled = false;
+
+        // Parpadea antes de desaparecer
+        yield return StartCoroutine(BlinkEffect());
+
+        // Instancia el papel al desaparecer el jefe
+        if (paperPrefab != null)
+        {
+            Vector3 spawnPos = paperSpawnPoint != null ? paperSpawnPoint.position : transform.position;
+            Instantiate(paperPrefab, spawnPos, Quaternion.identity);
+        }
+
+        Destroy(gameObject);
     }
 
     private IEnumerator BlinkEffect()

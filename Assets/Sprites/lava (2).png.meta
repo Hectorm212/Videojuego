@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 63cd62385a283cb4bb09d08469783734
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3596794158770042800
+    second: lava (2)_0
+  - first:
+      213: -3226857046494295462
+    second: lava (2)_1
+  - first:
+      213: -3630695092360628124
+    second: lava (2)_2
+  - first:
+      213: -2838605052539799716
+    second: lava (2)_3
+  - first:
+      213: 8375470091455549360
+    second: lava (2)_4
+  - first:
+      213: 1122658799548869922
+    second: lava (2)_5
+  - first:
+      213: 3276446112878120234
+    second: lava (2)_6
+  - first:
+      213: 3881350020157304844
+    second: lava (2)_7
+  - first:
+      213: -7156719309151185549
+    second: lava (2)_8
+  - first:
+      213: -7744387439912838558
+    second: lava (2)_9
+  - first:
+      213: 6311170958285462569
+    second: lava (2)_10
+  - first:
+      213: -1087712990144752695
+    second: lava (2)_11
+  - first:
+      213: 2273878856324318999
+    second: lava (2)_12
+  - first:
+      213: -3851544414050657445
+    second: lava (2)_13
+  - first:
+      213: 1477250949953349763
+    second: lava (2)_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lava (2)_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 556
+        width: 691
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058cf4ce4ce951ec0800000000000000
+      internalID: -3596794158770042800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_1
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 556
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5acdb2ec96e733d0800000000000000
+      internalID: -3226857046494295462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_2
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 555
+        width: 145
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468371cbc0e2d9dc0800000000000000
+      internalID: -3630695092360628124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_3
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 560
+        width: 144
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c577cb98ebf3b98d0800000000000000
+      internalID: -2838605052539799716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_4
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 68
+        width: 696
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfcd1c4ca5ab3470800000000000000
+      internalID: 8375470091455549360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_5
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 374
+        width: 156
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22da317ea3c749f00800000000000000
+      internalID: 1122658799548869922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_6
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 374
+        width: 155
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d4fcb5166487d20800000000000000
+      internalID: 3276446112878120234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_7
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 374
+        width: 138
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c007e6077435dd530800000000000000
+      internalID: 3881350020157304844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_8
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 226
+        width: 145
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3755ddcc4b93eac90800000000000000
+      internalID: -7156719309151185549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_9
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 321
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a9ff8a7a8668490800000000000000
+      internalID: -7744387439912838558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_10
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 225
+        width: 144
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cdd5d6c88c59750800000000000000
+      internalID: 6311170958285462569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_11
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 226
+        width: 160
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c318d46ccaa7e0f0800000000000000
+      internalID: -1087712990144752695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_12
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 68
+        width: 152
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7178b75b5c07e8f10800000000000000
+      internalID: 2273878856324318999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_13
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 68
+        width: 109
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bded303c09c8ac0800000000000000
+      internalID: -3851544414050657445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lava (2)_14
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 68
+        width: 144
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388e31489ef308410800000000000000
+      internalID: 1477250949953349763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lava (2)_0: -3596794158770042800
+      lava (2)_1: -3226857046494295462
+      lava (2)_10: 6311170958285462569
+      lava (2)_11: -1087712990144752695
+      lava (2)_12: 2273878856324318999
+      lava (2)_13: -3851544414050657445
+      lava (2)_14: 1477250949953349763
+      lava (2)_2: -3630695092360628124
+      lava (2)_3: -2838605052539799716
+      lava (2)_4: 8375470091455549360
+      lava (2)_5: 1122658799548869922
+      lava (2)_6: 3276446112878120234
+      lava (2)_7: 3881350020157304844
+      lava (2)_8: -7156719309151185549
+      lava (2)_9: -7744387439912838558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
