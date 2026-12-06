@@ -18820,7 +18820,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: -3, z: 0}
+  - first: {x: 158, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -18830,7 +18830,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 168, y: -3, z: 0}
+  - first: {x: 163, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 2
@@ -18840,7 +18840,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 169, y: -3, z: 0}
+  - first: {x: 164, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 2
@@ -18850,57 +18850,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 170, y: -3, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 171, y: -3, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 180, y: -3, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 181, y: -3, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 182, y: -3, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 183, y: -3, z: 0}
+  - first: {x: 165, y: -3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 2
@@ -18980,11 +18930,61 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: -2, z: 0}
+  - first: {x: 158, y: -2, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
       m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 177, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 178, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 179, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 184, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 185, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -19000,81 +19000,11 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: -1, z: 0}
+  - first: {x: 158, y: -1, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
       m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 174, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 175, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 176, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 177, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 187, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 188, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 189, y: -1, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 2
-      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -19180,11 +19110,51 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 0, z: 0}
+  - first: {x: 158, y: 0, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
       m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 169, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 170, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 171, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 172, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -19200,7 +19170,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 1, z: 0}
+  - first: {x: 158, y: 1, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19240,7 +19210,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 2, z: 0}
+  - first: {x: 158, y: 2, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19260,7 +19230,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 3, z: 0}
+  - first: {x: 158, y: 3, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19280,7 +19250,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 4, z: 0}
+  - first: {x: 158, y: 4, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19300,7 +19270,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 5, z: 0}
+  - first: {x: 158, y: 5, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19320,7 +19290,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 6, z: 0}
+  - first: {x: 158, y: 6, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19340,7 +19310,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 7, z: 0}
+  - first: {x: 158, y: 7, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19360,7 +19330,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 8, z: 0}
+  - first: {x: 158, y: 8, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19370,7 +19340,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 9, z: 0}
+  - first: {x: 158, y: 9, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19380,7 +19350,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 10, z: 0}
+  - first: {x: 158, y: 10, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19390,17 +19360,7 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 11, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 1
-      m_TileSpriteIndex: 1
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 160, y: 12, z: 0}
+  - first: {x: 158, y: 11, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 1
@@ -19416,10 +19376,10 @@ Tilemap:
     m_RefCount: 16
     m_Data: {fileID: 11400000, guid: f95b9c2e441a7a844a6b87bf209d644e, type: 2}
   - serializedVersion: 2
-    m_RefCount: 246
+    m_RefCount: 245
     m_Data: {fileID: 11400000, guid: 13cd7723e5b68ca4ca18ca8269d88fc3, type: 2}
   - serializedVersion: 2
-    m_RefCount: 1527
+    m_RefCount: 1524
     m_Data: {fileID: 11400000, guid: 1ce05449d2c21ce4786172f8080a7b15, type: 2}
   - serializedVersion: 2
     m_RefCount: 0
@@ -19444,10 +19404,10 @@ Tilemap:
     m_RefCount: 16
     m_Data: {fileID: 1685935324672158413, guid: aaa65d787991c034e95632478cd2eb80, type: 3}
   - serializedVersion: 2
-    m_RefCount: 246
+    m_RefCount: 245
     m_Data: {fileID: 4175069683661304659, guid: 918cda799d1f4594a89c34ae7cca1033, type: 3}
   - serializedVersion: 2
-    m_RefCount: 1527
+    m_RefCount: 1524
     m_Data: {fileID: 9058523604338947189, guid: 611a9fd4a7d66bd489bebc17c6b1d104, type: 3}
   - serializedVersion: 2
     m_RefCount: 0
@@ -19469,7 +19429,7 @@ Tilemap:
     m_Data: {fileID: -1953208557583127621, guid: 918cda799d1f4594a89c34ae7cca1033, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
-    m_RefCount: 1919
+    m_RefCount: 1915
     m_Data:
       e00: 1
       e01: 0
@@ -19489,7 +19449,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 1919
+    m_RefCount: 1915
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -19556,113 +19516,107 @@ CompositeCollider2D:
   m_ColliderPaths:
   - m_Collider: {fileID: 72095654}
     m_ColliderPaths:
-    - - X: 1610749952
+    - - X: 1590749952
         Y: -30650000
-      - X: 1610749952
-        Y: 130250000
-      - X: 1610350080
-        Y: 130750000
-      - X: 1599949952
-        Y: 130750000
-      - X: 1599250048
-        Y: 130450000
-      - X: 1599250048
-        Y: 125150000
-      - X: 1599331863
-        Y: 120485068
-      - X: 1599250048
+      - X: 1590749952
+        Y: 120250000
+      - X: 1590350080
+        Y: 120750000
+      - X: 1579949952
+        Y: 120750000
+      - X: 1579250048
         Y: 120450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 115150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 110485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 110450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 105150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 100485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 100450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 95150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 90485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 90450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 85150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 80485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 80450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 75150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 70485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 70450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 65150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 60485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 60450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 55150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 50485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 50450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 45150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 40485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 40450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 35150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 30485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 30450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 25150002
-      - X: 1599331863
+      - X: 1579331863
         Y: 20485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 20450000
-      - X: 1599250048
+      - X: 1579250048
         Y: 15150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 10485069
-      - X: 1599250048
+      - X: 1579250048
         Y: 10450001
-      - X: 1599250048
+      - X: 1579250048
         Y: 5150000
-      - X: 1599331863
+      - X: 1579331863
         Y: 485068
-      - X: 1599250048
+      - X: 1579250048
         Y: 450000
-      - X: 1599250048
+      - X: 1579250048
         Y: -4850000
-      - X: 1599331863
+      - X: 1579331863
         Y: -9514932
-      - X: 1599250048
+      - X: 1579250048
         Y: -9550000
-      - X: 1599250048
+      - X: 1579250048
         Y: -14850000
-      - X: 1599331863
+      - X: 1579331863
         Y: -19514932
-      - X: 1599250048
+      - X: 1579250048
         Y: -19550000
-      - X: 1599250048
+      - X: 1579250048
         Y: -24849998
-      - X: 1599350016
+      - X: 1579350016
         Y: -30550000
-      - X: 1599550080
+      - X: 1579550080
         Y: -30750000
-      - X: 1610549888
+      - X: 1590549888
         Y: -30750000
     - - X: 533636352
         Y: -162727280
@@ -19886,24 +19840,14 @@ CompositeCollider2D:
         Y: 19250000
       - X: 1120550016
         Y: 19250000
-    - - X: 1090749952
-        Y: -650000
-      - X: 1090749952
-        Y: 10250000
-      - X: 1090350080
-        Y: 10750000
-      - X: 1069950016
-        Y: 10750000
-      - X: 1069250048
-        Y: 10450001
-      - X: 1069250048
-        Y: 5150000
-      - X: 1069349952
-        Y: -550000
-      - X: 1069550016
-        Y: -749999
-      - X: 1090550016
-        Y: -749999
+    - - X: 1733636352
+        Y: 12727273
+      - X: 1686363648
+        Y: 12727273
+      - X: 1686363648
+        Y: -2727273
+      - X: 1733636352
+        Y: -2727273
     - - X: 1190749952
         Y: -650000
       - X: 1190749952
@@ -19940,22 +19884,58 @@ CompositeCollider2D:
         Y: -749999
       - X: 1250550016
         Y: -749999
-    - - X: 1903636352
-        Y: 2727273
-      - X: 1866363648
-        Y: 2727273
-      - X: 1866363648
-        Y: -12727273
-      - X: 1903636352
-        Y: -12727273
-    - - X: 1783636352
-        Y: 2727273
-      - X: 1736363648
-        Y: 2727273
-      - X: 1736363648
-        Y: -12727273
-      - X: 1783636352
-        Y: -12727273
+    - - X: 1090749952
+        Y: -650000
+      - X: 1090749952
+        Y: 10250000
+      - X: 1090350080
+        Y: 10750000
+      - X: 1069950016
+        Y: 10750000
+      - X: 1069250048
+        Y: 10450001
+      - X: 1069250048
+        Y: 5150000
+      - X: 1069349952
+        Y: -550000
+      - X: 1069550016
+        Y: -749999
+      - X: 1090550016
+        Y: -749999
+    - - X: 1803636352
+        Y: -7272727
+      - X: 1766363648
+        Y: -7272727
+      - X: 1766363648
+        Y: -22727272
+      - X: 1803636352
+        Y: -22727272
+    - - X: 1863636352
+        Y: -7272727
+      - X: 1836363648
+        Y: -7272727
+      - X: 1836363648
+        Y: -22727272
+      - X: 1863636352
+        Y: -22727272
+    - - X: 1060749952
+        Y: -20650000
+      - X: 1060749952
+        Y: -9750000
+      - X: 1060350016
+        Y: -9250000
+      - X: 1039950016
+        Y: -9250000
+      - X: 1039250048
+        Y: -9550000
+      - X: 1039250048
+        Y: -14850000
+      - X: 1039349952
+        Y: -20550000
+      - X: 1039550016
+        Y: -20750000
+      - X: 1060550016
+        Y: -20750000
     - - X: 770749952
         Y: -20650000
       - X: 770749952
@@ -19992,39 +19972,13 @@ CompositeCollider2D:
         Y: -20750000
       - X: 450550016
         Y: -20750000
-    - - X: 1060749952
-        Y: -20650000
-      - X: 1060749952
-        Y: -9750000
-      - X: 1060350016
-        Y: -9250000
-      - X: 1039950016
-        Y: -9250000
-      - X: 1039250048
-        Y: -9550000
-      - X: 1039250048
-        Y: -14850000
-      - X: 1039349952
-        Y: -20550000
-      - X: 1039550016
-        Y: -20750000
-      - X: 1060550016
-        Y: -20750000
-    - - X: 1843636352
+    - - X: 1663636352
         Y: -17272728
-      - X: 1796363648
+      - X: 1626363648
         Y: -17272728
-      - X: 1796363648
+      - X: 1626363648
         Y: -32727272
-      - X: 1843636352
-        Y: -32727272
-    - - X: 1723636352
-        Y: -17272728
-      - X: 1676363648
-        Y: -17272728
-      - X: 1676363648
-        Y: -32727272
-      - X: 1723636352
+      - X: 1663636352
         Y: -32727272
     - - X: 190750000
         Y: -30650000
@@ -20044,6 +19998,24 @@ CompositeCollider2D:
         Y: -30750000
       - X: 190550000
         Y: -30750000
+    - - X: 130750000
+        Y: -40650000
+      - X: 130750000
+        Y: -29750000
+      - X: 130350000
+        Y: -29250000
+      - X: 99950000
+        Y: -29250000
+      - X: 99250000
+        Y: -29550000
+      - X: 99250000
+        Y: -34850000
+      - X: 99350008
+        Y: -40550000
+      - X: 99550000
+        Y: -40750000
+      - X: 130550000
+        Y: -40750000
     - - X: 1030749952
         Y: -40650000
       - X: 1030749952
@@ -20079,24 +20051,6 @@ CompositeCollider2D:
       - X: 399550016
         Y: -40750000
       - X: 430550016
-        Y: -40750000
-    - - X: 130750000
-        Y: -40650000
-      - X: 130750000
-        Y: -29750000
-      - X: 130350000
-        Y: -29250000
-      - X: 99950000
-        Y: -29250000
-      - X: 99250000
-        Y: -29550000
-      - X: 99250000
-        Y: -34850000
-      - X: 99350008
-        Y: -40550000
-      - X: 99550000
-        Y: -40750000
-      - X: 130550000
         Y: -40750000
     - - X: 370750016
         Y: -50650000
@@ -20252,60 +20206,57 @@ CompositeCollider2D:
         Y: -147272736
   m_CompositePaths:
     m_Paths:
-    - - {x: 161.055, y: -3.075}
-      - {x: 161.075, y: -3.0649834}
-      - {x: 161.075, y: 13.025007}
-      - {x: 161.035, y: 13.075}
-      - {x: 159.995, y: 13.074999}
-      - {x: 159.925, y: 13.044983}
-      - {x: 159.925, y: 12.515}
-      - {x: 159.93317, y: 12.0485}
-      - {x: 159.925, y: 12.044983}
-      - {x: 159.925, y: 11.515}
-      - {x: 159.93317, y: 11.0485}
-      - {x: 159.925, y: 11.044983}
-      - {x: 159.925, y: 10.515}
-      - {x: 159.93317, y: 10.0485}
-      - {x: 159.925, y: 10.044983}
-      - {x: 159.925, y: 9.515}
-      - {x: 159.93317, y: 9.0485}
-      - {x: 159.925, y: 9.044983}
-      - {x: 159.925, y: 8.515}
-      - {x: 159.93317, y: 8.0485}
-      - {x: 159.925, y: 8.044983}
-      - {x: 159.925, y: 7.515}
-      - {x: 159.93317, y: 7.0485}
-      - {x: 159.925, y: 7.0449824}
-      - {x: 159.925, y: 6.5150003}
-      - {x: 159.93317, y: 6.0484996}
-      - {x: 159.925, y: 6.044982}
-      - {x: 159.925, y: 5.5150003}
-      - {x: 159.93317, y: 5.0484996}
-      - {x: 159.925, y: 5.044982}
-      - {x: 159.925, y: 4.5150003}
-      - {x: 159.93317, y: 4.0484996}
-      - {x: 159.925, y: 4.044982}
-      - {x: 159.925, y: 3.5150003}
-      - {x: 159.93317, y: 3.0484996}
-      - {x: 159.925, y: 3.044982}
-      - {x: 159.925, y: 2.5150006}
-      - {x: 159.93317, y: 2.0484996}
-      - {x: 159.925, y: 2.044982}
-      - {x: 159.925, y: 1.5150005}
-      - {x: 159.93317, y: 1.0484998}
-      - {x: 159.925, y: 1.0449821}
-      - {x: 159.925, y: 0.5150004}
-      - {x: 159.93317, y: 0.0484997}
-      - {x: 159.925, y: 0.044982}
-      - {x: 159.925, y: -0.4849996}
-      - {x: 159.93317, y: -0.9515003}
-      - {x: 159.925, y: -0.955018}
-      - {x: 159.925, y: -1.4849997}
-      - {x: 159.93317, y: -1.9515004}
-      - {x: 159.925, y: -1.955018}
-      - {x: 159.925, y: -2.4849994}
-      - {x: 159.93501, y: -3.0550077}
-      - {x: 159.95502, y: -3.075}
+    - - {x: 159.055, y: -3.075}
+      - {x: 159.075, y: -3.0649834}
+      - {x: 159.075, y: 12.025007}
+      - {x: 159.035, y: 12.075}
+      - {x: 157.995, y: 12.074999}
+      - {x: 157.925, y: 12.044983}
+      - {x: 157.925, y: 11.515}
+      - {x: 157.93317, y: 11.0485}
+      - {x: 157.925, y: 11.044983}
+      - {x: 157.925, y: 10.515}
+      - {x: 157.93317, y: 10.0485}
+      - {x: 157.925, y: 10.044983}
+      - {x: 157.925, y: 9.515}
+      - {x: 157.93317, y: 9.0485}
+      - {x: 157.925, y: 9.044983}
+      - {x: 157.925, y: 8.515}
+      - {x: 157.93317, y: 8.0485}
+      - {x: 157.925, y: 8.044983}
+      - {x: 157.925, y: 7.515}
+      - {x: 157.93317, y: 7.0485}
+      - {x: 157.925, y: 7.0449824}
+      - {x: 157.925, y: 6.5150003}
+      - {x: 157.93317, y: 6.0484996}
+      - {x: 157.925, y: 6.044982}
+      - {x: 157.925, y: 5.5150003}
+      - {x: 157.93317, y: 5.0484996}
+      - {x: 157.925, y: 5.044982}
+      - {x: 157.925, y: 4.5150003}
+      - {x: 157.93317, y: 4.0484996}
+      - {x: 157.925, y: 4.044982}
+      - {x: 157.925, y: 3.5150003}
+      - {x: 157.93317, y: 3.0484996}
+      - {x: 157.925, y: 3.044982}
+      - {x: 157.925, y: 2.5150006}
+      - {x: 157.93317, y: 2.0484996}
+      - {x: 157.925, y: 2.044982}
+      - {x: 157.925, y: 1.5150005}
+      - {x: 157.93317, y: 1.0484998}
+      - {x: 157.925, y: 1.0449821}
+      - {x: 157.925, y: 0.5150004}
+      - {x: 157.93317, y: 0.0484997}
+      - {x: 157.925, y: 0.044982}
+      - {x: 157.925, y: -0.4849996}
+      - {x: 157.93317, y: -0.9515003}
+      - {x: 157.925, y: -0.955018}
+      - {x: 157.925, y: -1.4849997}
+      - {x: 157.93317, y: -1.9515004}
+      - {x: 157.925, y: -1.955018}
+      - {x: 157.925, y: -2.4849994}
+      - {x: 157.93501, y: -3.0550077}
+      - {x: 157.95502, y: -3.075}
     - - {x: 53.363605, y: -17.272728}
       - {x: 53.363663, y: -16.272728}
       - {x: 64.63636, y: -16.272757}
@@ -20417,15 +20368,10 @@ CompositeCollider2D:
       - {x: 109.925, y: 2.5150006}
       - {x: 109.93501, y: 1.9449924}
       - {x: 109.955025, y: 1.9250001}
-    - - {x: 125.055, y: -0.0749999}
-      - {x: 125.075, y: -0.0649834}
-      - {x: 125.075, y: 1.0250071}
-      - {x: 125.034996, y: 1.075}
-      - {x: 122.99501, y: 1.074998}
-      - {x: 122.925, y: 1.0449821}
-      - {x: 122.925, y: 0.5150004}
-      - {x: 122.93501, y: -0.055007502}
-      - {x: 122.955025, y: -0.0749999}
+    - - {x: 173.36362, y: -0.2727273}
+      - {x: 173.36362, y: 1.2727274}
+      - {x: 168.63637, y: 1.272698}
+      - {x: 168.6364, y: -0.2727273}
     - - {x: 109.055, y: -0.0749999}
       - {x: 109.075, y: -0.0649834}
       - {x: 109.075, y: 1.0250071}
@@ -20444,14 +20390,32 @@ CompositeCollider2D:
       - {x: 113.925, y: 0.5150004}
       - {x: 113.93501, y: -0.055007502}
       - {x: 113.955025, y: -0.0749999}
-    - - {x: 178.36362, y: -1.2727274}
-      - {x: 178.36362, y: 0.2727273}
-      - {x: 173.63637, y: 0.27269801}
-      - {x: 173.6364, y: -1.2727274}
-    - - {x: 190.36362, y: -1.2727274}
-      - {x: 190.36362, y: 0.2727273}
-      - {x: 186.63637, y: 0.27269801}
-      - {x: 186.6364, y: -1.2727274}
+    - - {x: 125.055, y: -0.0749999}
+      - {x: 125.075, y: -0.0649834}
+      - {x: 125.075, y: 1.0250071}
+      - {x: 125.034996, y: 1.075}
+      - {x: 122.99501, y: 1.074998}
+      - {x: 122.925, y: 1.0449821}
+      - {x: 122.925, y: 0.5150004}
+      - {x: 122.93501, y: -0.055007502}
+      - {x: 122.955025, y: -0.0749999}
+    - - {x: 186.36362, y: -2.2727273}
+      - {x: 186.36362, y: -0.7272727}
+      - {x: 183.63637, y: -0.727302}
+      - {x: 183.6364, y: -2.2727273}
+    - - {x: 180.36362, y: -2.2727273}
+      - {x: 180.36362, y: -0.7272727}
+      - {x: 176.63637, y: -0.727302}
+      - {x: 176.6364, y: -2.2727273}
+    - - {x: 106.05499, y: -2.075}
+      - {x: 106.075, y: -2.0649834}
+      - {x: 106.07499, y: -0.97499293}
+      - {x: 106.03499, y: -0.925}
+      - {x: 103.994995, y: -0.92500204}
+      - {x: 103.925, y: -0.955018}
+      - {x: 103.925, y: -1.4849997}
+      - {x: 103.935005, y: -2.0550077}
+      - {x: 103.95502, y: -2.075}
     - - {x: 77.05499, y: -2.075}
       - {x: 77.075, y: -2.0649834}
       - {x: 77.07499, y: -0.97499293}
@@ -20470,23 +20434,10 @@ CompositeCollider2D:
       - {x: 43.925, y: -1.4849997}
       - {x: 43.93501, y: -2.0550077}
       - {x: 43.955013, y: -2.075}
-    - - {x: 106.05499, y: -2.075}
-      - {x: 106.075, y: -2.0649834}
-      - {x: 106.07499, y: -0.97499293}
-      - {x: 106.03499, y: -0.925}
-      - {x: 103.994995, y: -0.92500204}
-      - {x: 103.925, y: -0.955018}
-      - {x: 103.925, y: -1.4849997}
-      - {x: 103.935005, y: -2.0550077}
-      - {x: 103.95502, y: -2.075}
-    - - {x: 184.36362, y: -3.2727273}
-      - {x: 184.36362, y: -1.7272729}
-      - {x: 179.63637, y: -1.7273021}
-      - {x: 179.6364, y: -3.2727273}
-    - - {x: 172.36362, y: -3.2727273}
-      - {x: 172.36362, y: -1.7272729}
-      - {x: 167.63637, y: -1.7273021}
-      - {x: 167.6364, y: -3.2727273}
+    - - {x: 166.36362, y: -3.2727273}
+      - {x: 166.36362, y: -1.7272729}
+      - {x: 162.63637, y: -1.7273021}
+      - {x: 162.6364, y: -3.2727273}
     - - {x: 19.054995, y: -3.075}
       - {x: 19.075, y: -3.0649834}
       - {x: 19.074995, y: -1.9749929}
@@ -20496,15 +20447,6 @@ CompositeCollider2D:
       - {x: 14.925, y: -2.4849994}
       - {x: 14.935008, y: -3.0550077}
       - {x: 14.955011, y: -3.075}
-    - - {x: 43.054996, y: -4.075}
-      - {x: 43.075, y: -4.0649834}
-      - {x: 43.074997, y: -2.9749928}
-      - {x: 43.034985, y: -2.925}
-      - {x: 39.994995, y: -2.925002}
-      - {x: 39.925, y: -2.955018}
-      - {x: 39.925, y: -3.4849997}
-      - {x: 39.93501, y: -4.0550075}
-      - {x: 39.955013, y: -4.075}
     - - {x: 103.05499, y: -4.075}
       - {x: 103.075, y: -4.0649834}
       - {x: 103.07499, y: -2.9749928}
@@ -20514,6 +20456,15 @@ CompositeCollider2D:
       - {x: 99.925, y: -3.4849997}
       - {x: 99.935005, y: -4.0550075}
       - {x: 99.95502, y: -4.075}
+    - - {x: 43.054996, y: -4.075}
+      - {x: 43.075, y: -4.0649834}
+      - {x: 43.074997, y: -2.9749928}
+      - {x: 43.034985, y: -2.925}
+      - {x: 39.994995, y: -2.925002}
+      - {x: 39.925, y: -2.955018}
+      - {x: 39.925, y: -3.4849997}
+      - {x: 39.93501, y: -4.0550075}
+      - {x: 39.955013, y: -4.075}
     - - {x: 13.054995, y: -4.075}
       - {x: 13.075, y: -4.0649834}
       - {x: 13.074994, y: -2.9749928}
@@ -22469,9 +22420,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossScript
   player: {fileID: 0}
   detectionRadius: 8
+  leftLimit: {fileID: 990796187}
+  rightLimit: {fileID: 1915260435}
   speed: 5
-  maxLives: 3
   speedIncreasePerLostLife: 1
+  groundCheck: {fileID: 911212047}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  groundCheckRadius: 0.2
+  jumpForce: 13
+  jumpHeightThreshold: 1.2
+  jumpHorizontalRange: 5
+  jumpCooldown: 0.8
+  maxLives: 3
   damageToPlayer: 1
   stompForce: 7
   blinkDuration: 0.6
@@ -22484,14 +22446,14 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 784657687}
-  m_BodyType: 1
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 3
   m_Material: {fileID: 6200000, guid: 6565f2b59084bca33a2442db8e068654, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
@@ -22499,9 +22461,9 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!61 &784657690
 BoxCollider2D:
@@ -22533,21 +22495,21 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.4206009, y: -0.98417115}
+  m_Offset: {x: -0.017356873, y: -0.20711613}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 9.107142, y: 6.75}
+    oldSize: {x: 2.725, y: 3.9}
     newSize: {x: 8.5, y: 6.3}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 4.1499786, y: 4.331658}
+  m_Size: {x: 2.2486115, y: 3.5785046}
   m_EdgeRadius: 0
 --- !u!212 &784657691
 SpriteRenderer:
@@ -22598,7 +22560,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -5006592319449592552, guid: 34e9576734a666b499cc8bd9a8cae444, type: 3}
+  m_Sprite: {fileID: 1290913964270649740, guid: bb844b054e94d9a40bd10760f8054a9e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -22618,11 +22580,12 @@ Transform:
   m_GameObject: {fileID: 784657687}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 161.73, y: -5.13, z: 0}
-  m_LocalScale: {x: -1, y: 1, z: 1}
+  m_LocalPosition: {x: 161.98, y: -12.24, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1219237254}
+  - {fileID: 911212047}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &864233479
@@ -23132,6 +23095,37 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ae872509a79aa67439937bbf30f53f3e, type: 3}
+--- !u!1 &911212046
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 911212047}
+  m_Layer: 0
+  m_Name: GroundCheckBoss
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &911212047
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 911212046}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 784657692}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &960485951
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23276,6 +23270,37 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 716590221}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &990796186
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 990796187}
+  m_Layer: 0
+  m_Name: LeftLimit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &990796187
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 990796186}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 132.09, y: -12.04, z: 0}
+  m_LocalScale: {x: -1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1041137140
@@ -25256,6 +25281,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 864233482}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1915260434
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1915260435}
+  m_Layer: 0
+  m_Name: RightLimit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1915260435
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1915260434}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 162.25, y: -11.9, z: 0}
+  m_LocalScale: {x: -1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1951337666
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26446,6 +26502,8 @@ SceneRoots:
   - {fileID: 960485951}
   - {fileID: 632538056}
   - {fileID: 784657692}
+  - {fileID: 990796187}
+  - {fileID: 1915260435}
   - {fileID: 1984186182}
   - {fileID: 1618223691}
   - {fileID: 1995463884}
