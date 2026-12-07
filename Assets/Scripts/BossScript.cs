@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using System.Collections;
 
@@ -39,6 +38,10 @@ public class BossScript : MonoBehaviour
     [SerializeField] private float blinkDuration = 0.6f;
     [SerializeField] private float blinkInterval = 0.1f;
 
+    [Header("Recompensa al morir")]
+    [SerializeField] private GameObject paperPrefab;
+    [SerializeField] private Transform paperSpawnPoint; // Opcional: si queda vacio, aparece donde murio el jefe
+
     private Rigidbody2D rb;
     private Collider2D bossCollider;
     private SpriteRenderer[] spriteRenderers;
@@ -54,7 +57,6 @@ public class BossScript : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         bossCollider = GetComponent<Collider2D>();
-
         spriteRenderers = GetComponentsInChildren<SpriteRenderer>();
 
         lives = maxLives;
@@ -157,9 +159,7 @@ public class BossScript : MonoBehaviour
 
         Move(direction);
 
-        // Si el jugador esta en una plataforma superior,
-        // intentar saltar para alcanzarlo.
-
+        // Si el jugador esta en una plataforma superior, intentar saltar para alcanzarlo
         float heightDifference =
             player.position.y - transform.position.y;
 
@@ -339,14 +339,52 @@ public class BossScript : MonoBehaviour
 
         if (lives <= 0)
         {
-            isDead = true;
-            rb.linearVelocity = Vector2.zero;
-
-            Destroy(gameObject);
+            StartCoroutine(DeathRoutine());
             return;
         }
 
         StartCoroutine(BlinkEffect());
+    }
+
+    // ==========================
+    // MUERTE Y RECOMPENSA
+    // ==========================
+
+    private IEnumerator DeathRoutine()
+    {
+        isDead = true;
+
+        // Guardar la posicion antes del parpadeo: el jefe puede caer mientras espera.
+        Vector3 rewardPosition = paperSpawnPoint != null
+            ? paperSpawnPoint.position
+            : transform.position;
+
+        rb.linearVelocity = Vector2.zero;
+        rb.gravityScale = 0f;
+
+        if (bossCollider != null)
+            bossCollider.enabled = false;
+
+        // Parpadea antes de desaparecer
+        yield return StartCoroutine(BlinkEffect());
+
+        // Instancia el papel al desaparecer el jefe
+        if (paperPrefab != null)
+        {
+            GameObject reward = Instantiate(
+                paperPrefab,
+                rewardPosition,
+                Quaternion.identity
+            );
+
+            reward.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("BossScript: paperPrefab no está asignado en el Inspector.");
+        }
+
+        Destroy(gameObject);
     }
 
     // ==========================
